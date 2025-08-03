@@ -29,7 +29,7 @@ export function HomeSection() {
           />
           
           <h1 className="font-poppins font-bold text-4xl sm:text-5xl lg:text-6xl mb-4">
-            John Developer
+            Raunak Raj
           </h1>
           
           <p className="text-xl sm:text-2xl text-primary font-medium mb-6">
